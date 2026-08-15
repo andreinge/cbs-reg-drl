@@ -5,10 +5,12 @@ If you find this code or our paper useful in your research, please consider citi
 
 ```bibtex
 @article{inge2026representation,
-  title={Representation Regularization in Distributional Reinforcement Learning},
-  author={Inge, Andr{\'e} and Nordqvist, Jonas and Lindenberg, Bj{\"o}rn and Lindahl, Karl-Olof},
-  journal = {},
-  year={2026}
+    title={Representation Regularization in Distributional Reinforcement Learning},
+    author={André Inge and Jonas Nordqvist and Björn Lindenberg and Karl-Olof Lindahl},
+    journal={Reinforcement Learning Journal},
+    volume={7},
+    pages={},
+    year={2026}
 }
 
 ```
